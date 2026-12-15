@@ -1,0 +1,41 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+    <OutputType>Exe</OutputType>
+    <!-- xunit.v3 4.x is a Microsoft.Testing.Platform app; keep `dotnet test` on VSTest (xunit.runner.visualstudio),
+         so coverlet and the trx logger used by the Nuke build keep working on the .NET 10 SDK. -->
+    <IsTestingPlatformApplication>false</IsTestingPlatformApplication>
+  </PropertyGroup>
+
+  <ItemGroup>
+	  <PackageReference Include="coverlet.collector" />
+	  <PackageReference Include="Microsoft.NET.Test.Sdk" />
+	  <PackageReference Include="NSubstitute" />
+	  <PackageReference Include="xunit.v3" />
+	  <PackageReference Include="xunit.runner.visualstudio" />
+	  <PackageReference Include="Microsoft.EntityFrameworkCore.InMemory" />
+	  <PackageReference Include="Bogus" />
+	  <PackageReference Include="Shouldly" />
+	  <PackageReference Include="Microsoft.Extensions.Logging.Debug" />
+	  <PackageReference Include="Microsoft.Extensions.Logging.Console" />
+
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="Xunit" />
+  </ItemGroup>
+
+  <ItemGroup>
+	<ProjectReference Include="..\Infrastructure\Infrastructure.csproj" />
+	<ProjectReference Include="..\Domain\Domain.csproj" />
+	<ProjectReference Include="..\Api\Api.csproj" />
+  </ItemGroup>
+
+
+</Project>

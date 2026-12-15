@@ -1,0 +1,34 @@
+# Ignore file for Server/Api/Dockerfile (BuildKit picks up <Dockerfile>.dockerignore next to
+# the Dockerfile). The build context is the repository root; only the root build files and the
+# Server sources are sent.
+*
+!global.json
+!Directory.Build.props
+!Directory.Packages.props
+!Server/
+
+**/.classpath
+**/.dockerignore
+**/.env
+**/.git
+**/.gitignore
+**/.project
+**/.settings
+**/.toolstarget
+**/.vs
+**/.vscode
+**/*.*proj.user
+**/*.dbmdl
+**/*.jfm
+**/azds.yaml
+**/bin
+**/charts
+**/docker-compose*
+**/Dockerfile*
+**/node_modules
+**/npm-debug.log
+**/obj
+**/secrets.dev.yaml
+**/values.dev.yaml
+**/NuGet.Config
+**/nuget.config
