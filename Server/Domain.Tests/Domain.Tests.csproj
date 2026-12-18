@@ -9,7 +9,7 @@
     <IsTestProject>true</IsTestProject>
     <OutputType>Exe</OutputType>
     <!-- xunit.v3 4.x is a Microsoft.Testing.Platform app; keep `dotnet test` on VSTest (xunit.runner.visualstudio),
-         so coverlet and the trx logger used by the Nuke build keep working on the .NET 10 SDK. -->
+         so coverlet and the trx logger used by the CI build keep working on the .NET 10 SDK. -->
     <IsTestingPlatformApplication>false</IsTestingPlatformApplication>
   </PropertyGroup>
 

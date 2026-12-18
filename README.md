@@ -64,8 +64,6 @@ cd Client && npm ci && npm run dev             # standalone on http://localhost:
 cd Client && npm run build && npm run lint && npm test
 ```
 
-Build as the pipelines do (NUKE, `build/`): `./build.ps1` or `./build.sh`.
-
 ## Documentation
 
 - [docs/user/](docs/user/README.md): using the map and the viewer

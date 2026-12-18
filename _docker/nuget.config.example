@@ -13,8 +13,7 @@
 
   The Gaeco.* packages come from the gaeco feed.
 
-  CI does not use this file: the pipelines build through Nuke with
-  Dockerfile_Pipe and never read the compose secrets section.
+  The CI build does not use this file.
 -->
 <configuration>
   <packageSources>

@@ -25,7 +25,7 @@ public class BuildingLocationTests
 {
     /// <summary>A building with the values a test cares about and defaults for the rest.</summary>
     private static BuildingLocation CreateBuilding(
-        string name = "RONDO",
+        string name = "Test Building",
         DateTimeOffset? updatedAt = null)
     {
         var builder = BuildingLocationDomainBuilder

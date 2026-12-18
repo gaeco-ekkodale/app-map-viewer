@@ -23,9 +23,9 @@
     <PackageVersion Include="FastEndpoints" Version="9.0.0" />
     <PackageVersion Include="FastEndpoints.Swagger" Version="9.0.0" />
     <PackageVersion Include="Confluent.Kafka" Version="2.16.0" />
-    <PackageVersion Include="Gaeco.Access.Projection" Version="[0.9.5-dev.5]" />
-    <PackageVersion Include="Gaeco.Graph.Projection" Version="[0.9.5-dev.3]" />
-    <PackageVersion Include="Gaeco.UseCase.Projection" Version="[0.9.5-dev.3]" />
+    <PackageVersion Include="Gaeco.Access.Projection" Version="[0.9.5]" />
+    <PackageVersion Include="Gaeco.Graph.Projection" Version="[0.9.5]" />
+    <PackageVersion Include="Gaeco.UseCase.Projection" Version="[0.9.5]" />
   </ItemGroup>
 
   <ItemGroup Label="Logging / telemetry">
@@ -57,7 +57,7 @@
   </ItemGroup>
 
   <ItemGroup Label="Build (Nuke)">
-    <!-- Shared build of the gaeco repos; brings NUKE and the patched transitive versions. -->
+    <!-- The CI build (build/, not part of the public repository); brings NUKE and the patched transitive versions. -->
     <PackageVersion Include="Gaeco.Pipelines.Build" Version="1.*" />
   </ItemGroup>
 </Project>
